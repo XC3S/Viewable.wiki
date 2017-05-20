@@ -31,5 +31,5 @@ screen -dmS electron xvfb-run /home/ubuntu/Viewable/node_modules/.bin/electron /
 
 # Crontab
 
-nano /etc/crontab
+sudo nano /etc/crontab
 */5 * * * * root /home/ubuntu/Viewable/job.sh
